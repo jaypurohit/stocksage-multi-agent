@@ -1,33 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="1cc8b7fb-4d72-4780-80ea-3198e5d19359" name="Changes" comment="">
+    <list default="true" id="1cc8b7fb-4d72-4780-80ea-3198e5d19359" name="Changes" comment="stocksage-multi-agent application">
       <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/stocksage-multi-agent.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/agents/financial_agent.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/agents/medical_agent.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ingestion/fetch_news.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ingestion/fetch_prices.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mcp_servers/financial_server.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mcp_servers/medical_server.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pipeline/prices_gold.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pipeline/prices_silver.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/rag/build_medical_index.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/rag/build_news_index.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/rag/prompt_builder.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/rag/rag_core.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/rag/rag_pipeline.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/rag/retriever.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/supervisor/state.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/supervisor/supervisor_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/agents/quant_agent.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/migrate_gold_to_postgres.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shared/db.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shared/llm_utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_db.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/supervisor/supervisor_graph.py" beforeDir="false" afterPath="$PROJECT_DIR$/supervisor/supervisor_graph.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,8 +25,25 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;jaypurohit&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jaypurohit/stocksage-multi-agent.git&quot;,
+    &quot;accountId&quot;: &quot;469437f5-cd59-40cc-acd9-4dd6ec446377&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -52,26 +52,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.build_medical_index.executor": "Run",
-    "Python.build_news_index.executor": "Run",
-    "Python.build_resume.executor": "Run",
-    "Python.fetch_news.executor": "Run",
-    "Python.fetch_prices.executor": "Run",
-    "Python.financial_server.executor": "Run",
-    "Python.main.executor": "Run",
-    "Python.prices_gold.executor": "Run",
-    "Python.prices_silver.executor": "Run",
-    "Python.rag_pipeline.executor": "Run",
-    "Python.supervisor_graph.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.build_medical_index.executor&quot;: &quot;Run&quot;,
+    &quot;Python.build_news_index.executor&quot;: &quot;Run&quot;,
+    &quot;Python.build_resume.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fetch_news.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fetch_prices.executor&quot;: &quot;Run&quot;,
+    &quot;Python.financial_server.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.prices_gold.executor&quot;: &quot;Run&quot;,
+    &quot;Python.prices_silver.executor&quot;: &quot;Run&quot;,
+    &quot;Python.quant_agent.executor&quot;: &quot;Run&quot;,
+    &quot;Python.rag_pipeline.executor&quot;: &quot;Run&quot;,
+    &quot;Python.supervisor_graph.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;setting__Integrations__&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
@@ -81,7 +82,7 @@
       <recent name="$PROJECT_DIR$/ingestion" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.financial_server">
+  <component name="RunManager" selected="Python.supervisor_graph">
     <configuration name="build_medical_index" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="stocksage-multi-agent" />
       <option name="ENV_FILES" value="" />
@@ -105,29 +106,6 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="build_news_index" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="stocksage-multi-agent" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/rag" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/rag/build_news_index.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <configuration name="financial_server" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="stocksage-multi-agent" />
       <option name="ENV_FILES" value="" />
@@ -143,6 +121,29 @@
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="RUN_TOOL" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/mcp_servers/financial_server.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="quant_agent" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="stocksage-multi-agent" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/agents" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/agents/quant_agent.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -199,11 +200,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.financial_server" />
         <item itemvalue="Python.supervisor_graph" />
+        <item itemvalue="Python.quant_agent" />
+        <item itemvalue="Python.financial_server" />
         <item itemvalue="Python.build_medical_index" />
         <item itemvalue="Python.rag_pipeline" />
-        <item itemvalue="Python.build_news_index" />
       </list>
     </recent_temporary>
   </component>
@@ -222,6 +223,15 @@
       <option name="presentableId" value="Default" />
       <updated>1788478397580</updated>
     </task>
+    <task id="LOCAL-00001" summary="stocksage-multi-agent application">
+      <option name="closed" value="true" />
+      <created>1794963612334</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1794963612334</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -234,5 +244,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="stocksage-multi-agent application" />
+    <option name="LAST_COMMIT_MESSAGE" value="stocksage-multi-agent application" />
   </component>
 </project>
