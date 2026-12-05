@@ -10,7 +10,16 @@ import config
 from shared.db import get_engine
 from supervisor.supervisor_graph import Supervisor
 
+from fastapi.middleware.cors import CORSMiddleware
+
 app = FastAPI(title="StockSage API")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],   # Vite dev server
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 supervisor = Supervisor()
 engine = get_engine()
